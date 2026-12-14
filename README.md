@@ -7,7 +7,7 @@ recreation of the 1980 arcade classic, with a high-score table shared by everyon
 ![A round in play](https://raw.githubusercontent.com/jfvilas/rallyx/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
-- Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/rallyx`)
+- Plugin source: https://github.com/jfvilas/rallyx
 - The game is MIT licensed, Copyright (c) 2017 Marco Parenzan; see [NOTICE.md](NOTICE.md).
 
 ## What it is

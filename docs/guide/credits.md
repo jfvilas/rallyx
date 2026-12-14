@@ -3,7 +3,7 @@
 ## Rally-X plugin
 
 An open source Kwirth plugin, published as `@jfvilas/kwirth-plugin-rallyx`. Source code at
-[github.com/jfvilas/kwirth](https://github.com/jfvilas/kwirth) (folder `plugins/rallyx`).
+[github.com/jfvilas/rallyx](https://github.com/jfvilas/rallyx).
 
 ## Game
 
