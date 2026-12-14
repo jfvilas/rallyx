@@ -4,7 +4,7 @@ A Rally-X arcade game inside a [Kwirth](https://kwirthmagnify.dev) tab: drive yo
 pick up the flags before the fuel runs out, and lose the red cars behind a cloud of smoke. A homebrew
 recreation of the 1980 arcade classic, with a high-score table shared by everyone on the cluster.
 
-![A round in play](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/rallyx/docs/screenshots/game.png)
+![A round in play](https://raw.githubusercontent.com/jfvilas/rallyx/master/docs/screenshots/game.png)
 
 - Kwirth: https://kwirthmagnify.dev — source at https://github.com/kwirthmagnify/kwirth
 - Plugin source: https://github.com/jfvilas/kwirth (folder `plugins/rallyx`)
@@ -60,15 +60,15 @@ Then install `rallyx` from the plugin manager. No restart is needed and it depen
 
 The setup:
 
-![Setup](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/rallyx/docs/screenshots/setup.png)
+![Setup](https://raw.githubusercontent.com/jfvilas/rallyx/master/docs/screenshots/setup.png)
 
 The title screen:
 
-![Title](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/rallyx/docs/screenshots/title.png)
+![Title](https://raw.githubusercontent.com/jfvilas/rallyx/master/docs/screenshots/title.png)
 
 Full screen:
 
-![Full screen](https://raw.githubusercontent.com/jfvilas/kwirth/master/plugins/rallyx/docs/screenshots/fullscreen.png)
+![Full screen](https://raw.githubusercontent.com/jfvilas/rallyx/master/docs/screenshots/fullscreen.png)
 
 ## Building
 
