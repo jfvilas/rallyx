@@ -3,4 +3,7 @@ dist/
 tests/.out/
 docs/*.tgz
 e2e/test-results/
+# the same, when Playwright is run from the root
+test-results/
+playwright-report/
 e2e/.creds.json
